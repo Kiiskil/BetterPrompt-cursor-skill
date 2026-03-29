@@ -2,7 +2,7 @@
 
 **Lyhyesti:** annat lyhyen tai sekavan pyynnön — saat takaisin **selkeämmän, valmiin tekstin**, jonka voit kopioida suoraan tekoälychattiin.
 
-Tämä ei ole itsenäinen “äly”: se hyödyntää **omaasi tietopankkia** ([DataBank-MCP](https://github.com/Kiiskil/DataBank-MCP)), jossa dokumentit on jo indeksoitu hakua varten. **Ilman tietopankkia** Python-paketti ja proxy eivät rikasta mitään; Cursor-skill puolestaan olettaa, että **Databank AI** on jo kytketty Cursoriin.
+Tämä ei ole itsenäinen “äly”: se hyödyntää **omaa tietopankkiasi** ([DataBank-MCP](https://github.com/Kiiskil/DataBank-MCP)), jossa dokumentit on jo indeksoitu hakua varten. **Ilman tietopankkia** Python-paketti ja proxy eivät rikasta mitään; Cursor-skill puolestaan olettaa, että **Databank AI** on jo kytketty Cursoriin.
 
 ## Kenelle tämä on?
 
@@ -24,7 +24,7 @@ pip install -e ".[dev]"
 |------|------|
 | **Cursor-skill** | Kopioi kansio `.cursor/skills/betterprompt-enrich/` joko projektiin tai henkilökohtaiseen `~/.cursor/skills/betterprompt-enrich/`, jolloin skill on käytössä kaikissa projekteissa. Tarvitset Cursorissa **Databank AI** -yhteyden (sama kuin muutenkin tietopankin kanssa). |
 | **Komento** | `betterprompt-enrich "oma luonnos"` — vaatii, että tietopankki ja sen avaimet on konfiguroitu koneellesi kuten [DataBank-MCP](https://github.com/Kiiskil/DataBank-MCP) -ohjeessa. |
-| **Proxy** (valinnainen) | `betterprompt-serve` — välipalvelin chat-sovelluksille; sama tietopankki-/ympäristövaatimus kuin komennossa. Tarkemmat muuttujat ja esimerkit: `Docs/concept.md`. |
+| **Proxy** (valinnainen) | `betterprompt-serve` — välipalvelin chat-sovelluksille; sama tietopankki-/ympäristövaatimus kuin komennossa. Ympäristömuuttujat: `src/betterprompt/settings.py`. |
 
 ## Mistä apua, jos en tunne datapankkia?
 
