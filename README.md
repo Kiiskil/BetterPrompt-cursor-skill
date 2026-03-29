@@ -82,3 +82,7 @@ Asenna kopioimalla `.cursor/skills/betterprompt-enrich/` projektiin tai käyttä
 ```bash
 pytest
 ```
+
+## Lisenssi
+
+[MIT](LICENSE).
