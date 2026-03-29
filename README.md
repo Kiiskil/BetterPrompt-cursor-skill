@@ -70,7 +70,10 @@ betterprompt-enrich --raw "debug"
 
 ## Cursor-skill
 
-Asenna kopioimalla `.cursor/skills/betterprompt-enrich/` projektiin tai käyttämällä tätä repoa workspaceena. Skill nojaa **Databank AI** -MCP:hen Cursorissa.
+Skill nojaa **Databank AI** -MCP:hen Cursorissa (`zt_query`).
+
+- **Projektissa:** jätä `.cursor/skills/betterprompt-enrich/` repoon tai kopioi se työprojektiin.
+- **Globaalisti (kaikki workspacet):** kopioi sama hakemisto polkuun `~/.cursor/skills/betterprompt-enrich/` (Cursor lukee henkilökohtaiset skillit sieltä). Voit myös tehdä symlinkin reposta tuohon polkuun, jolloin päivitykset näkyvät molemmissa.
 
 ## Dokumentaatio
 

@@ -5,6 +5,8 @@ description: Tuottaa valmiin parannetun promptin (liitä-valmis) kutsumalla Data
 
 # BetterPrompt — promptin rikastus (Databank AI MCP)
 
+Projektiskilli (mukana repossa). **Globaaliksi:** kopioi koko `.cursor/skills/betterprompt-enrich/` polkuun `~/.cursor/skills/betterprompt-enrich/` — tarkemmin README.
+
 ## Tarkoitus
 
 Käyttää **suoraan** Cursorissa käytössä olevaa **Databank AI** -MCP-palvelinta ja sen työkalua **`zt_query`**. Tavoite: datapankki tuottaa **valmiin parannetun promptin** (liitä-valmis), ei ohjeita “miten prompttia muokataan”. Tulos: alkuperäinen luonnos + parannettu promptti yhdessä blokissa.
@@ -75,11 +77,11 @@ Sano että **parannettu promptti** -osion voi kopioida suoraan seuraavaan malliv
 
 ## Varasuunnitelma (ei MCP:tä)
 
-Jos **Databank AI** ei ole käytettävissä, voit ehdottaa reposta:
+Jos **Databank AI** ei ole käytettävissä, voit ehdottaa [BetterPrompt](https://github.com/Kiiskil/BetterPrompt-cursor-skill)-reposta:
 
-`betterprompt-enrich "luonnos"` (vaatii `BETTERPROMPT_MCP_ARGV_JSON` + `ANTHROPIC_API_KEY` shellissä — katso `README.md`).
+`betterprompt-enrich "luonnos"` (vaatii `BETTERPROMPT_MCP_ARGV_JSON` + `ANTHROPIC_API_KEY` shellissä — katso repun README).
 
 ## Viitteet
 
-- Koodi: `src/betterprompt/pipeline/enrich.py` (kysymämalli), `merge.py` (parsintasäännöt).
-- Datapankki: `zt_query` palauttaa JSON-tekstin; rakenne kuten `devworkflow/zt_rag/cli_runner.py` / MCP-työkalu.
+- Koodi: [BetterPrompt-cursor-skill](https://github.com/Kiiskil/BetterPrompt-cursor-skill) — `src/betterprompt/pipeline/enrich.py` (kysymämalli), `merge.py` (parsintasäännöt).
+- Datapankki: `zt_query` palauttaa JSON-tekstin; rakenne kuten DataBank-MCP / `zt_rag`.
